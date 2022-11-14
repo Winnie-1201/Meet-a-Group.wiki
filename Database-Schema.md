@@ -1,1 +1,1 @@
-# Database Schema
+[Schema](https://github.com/Winnie-1201/Meet-a-Group/tree/master/backend#database-schema-design)
