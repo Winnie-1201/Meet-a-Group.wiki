@@ -1,0 +1,2 @@
+# API Documentation
+API routes used to interact with the database
