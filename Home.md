@@ -6,7 +6,7 @@
 
 ## [Feature List](https://github.com/Winnie-1201/Meet-a-Group/wiki/Feature-Lists)
 
-##[Redux Store Shape](https://github.com/Winnie-1201/Meet-a-Group/wiki/Redux-Store-Shape)
+## [Redux Store Shape](https://github.com/Winnie-1201/Meet-a-Group/wiki/Redux-Store-Shape)
 
 
 
